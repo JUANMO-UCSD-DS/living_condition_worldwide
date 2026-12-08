@@ -4,7 +4,7 @@
 
 An interactive D3.js dashboard that explores how living conditions and development changed across countries from 1960 to 2020. The project brings together five World Bank indicators covering digital access, infrastructure, research investment, and demographic change.
 
-Developed as a team project for **DSC 209R at the University of California San Diego**.
+
 
 ## Research question
 
