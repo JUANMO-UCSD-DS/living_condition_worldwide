@@ -82,6 +82,6 @@ cd living_condition_worldwide
 python3 -m http.server 8000
 ```
 
-Open [http://localhost:8000](http://localhost:8000) in your browser. The local server lets the page load the chart data over HTTP.
+Keep the Terminal window open while the server is running. On the same computer, type http://localhost:8000 into your browser’s address bar.
 
 
