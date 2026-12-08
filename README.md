@@ -84,11 +84,4 @@ python3 -m http.server 8000
 
 Open [http://localhost:8000](http://localhost:8000) in your browser. The local server lets the page load the chart data over HTTP.
 
-## Team and contributions
 
-**Juan Mo, Nick Puckdee, Snigdha Tiwari, and Anuradha Jaganathan**
-
-- **Juan Mo** contributed the electricity-access maps, the R&D expenditure chart, and the population-aging chart, including data preparation for those views.
-- **Nick Puckdee** prepared the checkpoint video, tested the visualizations, checked project requirements, and worked on the final write-up and submission.
-- **Snigdha Tiwari** set up the initial project structure and charts, added interactions for the internet and aging views, and synchronized map zooming.
-- **Anuradha Jaganathan** implemented brush zoom for the fertility chart and added the chart navigation controls.
